@@ -3,11 +3,9 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactSplit from '@/components/sections/contact/ContactSplit';
-import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureHoverPattern from '@/components/sections/feature/featureHoverPattern/FeatureHoverPattern';
 import FooterBase from '@/components/sections/footer/FooterBase';
 import HeroSplitDoubleCarousel from '@/components/sections/hero/HeroSplitDoubleCarousel';
-import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
@@ -40,6 +38,7 @@ export default function LandingPage() {
           <NavbarLayoutFloatingInline 
             navItems={navItems}
             brandName="Frontend Dev"
+            button={{ text: "Get Started", href: "#contact" }}
           />
         </div>
 
@@ -71,7 +70,8 @@ export default function LandingPage() {
             useInvertedBackground={true}
             products={[
               { id: "p1", name: "SaaS Dashboard", price: "Next.js", imageSrc: "http://img.b2bpic.net/free-photo/3d-graph-computer-illustration_23-2151884874.jpg" },
-              { id: "p2", name: "E-commerce Store", price: "TypeScript", imageSrc: "http://img.b2bpic.net/free-photo/phone-14-pro-front-side-arabic-themed-background_187299-35433.jpg?_wi=1" }
+              { id: "p2", name: "E-commerce Store", price: "TypeScript", imageSrc: "http://img.b2bpic.net/free-photo/phone-14-pro-front-side-arabic-themed-background_187299-35433.jpg?_wi=1" },
+              { id: "p3", name: "Portfolio Site", price: "Tailwind", imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg?_wi=1" }
             ]}
             textboxLayout="split"
           />
