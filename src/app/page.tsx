@@ -69,7 +69,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -110,7 +110,7 @@ export default function LandingPage() {
             "Type Safety",
             "Efficiency",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg?_wi=2",
           imageAlt: "professional developer workspace",
         },
         {
@@ -121,7 +121,7 @@ export default function LandingPage() {
             "Performance",
             "Design",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/phone-14-pro-front-side-arabic-themed-background_187299-35433.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/phone-14-pro-front-side-arabic-themed-background_187299-35433.jpg?_wi=1",
           imageAlt: "professional developer workspace",
         },
       ]}
@@ -142,7 +142,7 @@ export default function LandingPage() {
           name: "SaaS Dashboard",
           price: "React/Next.js",
           variant: "Web App",
-          imageSrc: "http://img.b2bpic.net/free-photo/phone-14-pro-front-side-arabic-themed-background_187299-35433.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/phone-14-pro-front-side-arabic-themed-background_187299-35433.jpg?_wi=2",
         },
         {
           id: "p2",
